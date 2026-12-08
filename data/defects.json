@@ -1,0 +1,38 @@
+[
+  {
+    "id": "DEF-7de4649f",
+    "zone_id": "ZON-fb30553d",
+    "title": "Crack above window",
+    "defect_type": "Wall crack",
+    "description": "big crack above window",
+    "severity": "Moderate",
+    "priority": "Medium",
+    "status": "Open",
+    "intervention_ids": [],
+    "created_at": "2026-12-07T07:27:11+05:30"
+  },
+  {
+    "id": "DEF-3ec19e83",
+    "zone_id": "ZON-fb30553d",
+    "title": "Foundation defect",
+    "defect_type": "foundation crack",
+    "description": "a deep crack in the foundation of West wall",
+    "severity": "High",
+    "priority": "Urgent",
+    "status": "Open",
+    "intervention_ids": [],
+    "created_at": "2026-12-08T07:51:44+05:30"
+  },
+  {
+    "id": "DEF-9474db5f",
+    "zone_id": "ZON-fb30553d",
+    "title": "Flaking paint on West wall",
+    "defect_type": "damaged paint",
+    "description": "paint is being peeled off",
+    "severity": "Moderate",
+    "priority": "Low",
+    "status": "Open",
+    "intervention_ids": [],
+    "created_at": "2026-12-08T08:12:38+05:30"
+  }
+]
